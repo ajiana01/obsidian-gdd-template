@@ -1,0 +1,12 @@
+# Obsidian workspace & cache (changes constantly per device)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/graph.json
+.trash/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*~
+*.tmp
